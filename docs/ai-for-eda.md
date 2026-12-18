@@ -42,8 +42,9 @@ Where machine learning meets chip design. This category covers LLM-driven assist
   `License: BSD-3-Clause` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[SemiKong](https://github.com/aitomatic/semikong)** — Semiconductor-domain open language model plus an ontology and knowledge graph covering design, fabrication, test and packaging.
   `License: MIT` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
-- **[SILICONPILOT](https://github.com/nazeeh111/SILICONPILOT)** - Compile small neural classifiers into fixed-point Verilog with recorded Lattice ECP5 FPGA synthesis results.QQNLQQ  `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted, wrap this in mcp-eda-server*
-- - **[DRiLLS](https://github.com/scale-lab/DRiLLS)** — Reinforcement-learning agent that searches ABC optimization-command sequences to reduce area under a delay constraint (ASP-DAC'20).
+- **[SILICONPILOT](https://github.com/nazeeh111/SILICONPILOT)** - Compile small neural classifiers into fixed-point Verilog with recorded Lattice ECP5 FPGA synthesis results.
+  `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted, wrap this in mcp-eda-server*
+- **[DRiLLS](https://github.com/scale-lab/DRiLLS)** — Reinforcement-learning agent that searches ABC optimization-command sequences to reduce area under a delay constraint (ASP-DAC'20).
   `License: BSD-3-Clause` | `Last commit: 2023` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted*
 - **[Gamora](https://github.com/Yu-Maryland/Gamora)** — Graph-neural-network framework for symbolic reasoning over large-scale Boolean networks, trained to label adder structures in gate-level And-Inverter Graphs (DAC'23).
   `License: MIT` | `Last commit: 2025` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted*
