@@ -22,8 +22,9 @@ Where a benchmark has been **run with the [Vibe-IC](https://github.com/vibeic/vi
   `License: see repo` | `Last commit: 2025`
 - **[ResBench](https://github.com/jultrishyyy/ResBench)** — **Resource-aware** benchmark for LLM-generated FPGA designs — scores LUT / FF / DSP utilization alongside functional correctness.
   `License: see repo` | `Last commit: 2025`
-- **[Silicon-Verdict](https://github.com/nazeeh111/Silicon-Verdict)** - Open test chip and pre-silicon benchmark for checking whether circuit optimization rankings survive fabrication.QQNLQQ  `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted, wrap this in mcp-eda-server*
-- - **[ChipAgentsBench](https://www.ieee-edps.com/archives/2025/c/1000zhang.pdf)** — ChipAgents' agentic design + verification benchmark (IEEE-EDPS 2025): ~30k-line / ~112-file real projects with UVM-generation and waveform-debugging task types; SOTA open-source agents score <25%. A task subset + test harness + leaderboard were announced.
+- **[Silicon-Verdict](https://github.com/nazeeh111/Silicon-Verdict)** - Open test chip and pre-silicon benchmark for checking whether circuit optimization rankings survive fabrication.
+  `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted, wrap this in mcp-eda-server*
+- **[ChipAgentsBench](https://www.ieee-edps.com/archives/2025/c/1000zhang.pdf)** — ChipAgents' agentic design + verification benchmark (IEEE-EDPS 2025): ~30k-line / ~112-file real projects with UVM-generation and waveform-debugging task types; SOTA open-source agents score <25%. A task subset + test harness + leaderboard were announced.
   `License: subset release announced (paper)` | `Last commit: 2025` | *(planned — Vibe-IC run once the open subset ships)*
 
 ---
