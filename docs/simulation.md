@@ -10,6 +10,8 @@ Digital, analog, and mixed-signal simulators plus waveform viewers.
   `License: LGPL-3.0 / Artistic-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-wrapped-brightgreen) *via `eda_lint` (lint mode)*
 - **[Surelog](https://github.com/chipsalliance/Surelog)** — SystemVerilog 2017 pre-processor, parser and elaborator. Produces UHDM output consumable by Yosys, Verilator and custom analysis tools.
   `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
+- **[xezim](https://github.com/aionhw/xezim)** — Event-driven, 4-state SystemVerilog simulator written in Rust, targeting IEEE 1800-2023 and UVM testbenches.
+  `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[UHDM](https://github.com/chipsalliance/UHDM)** — Universal Hardware Data Model: IEEE SystemVerilog object model with VPI interface used as the compiled interchange format between Surelog and downstream tools.
   `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[Yosys (CXXRTL backend)](https://github.com/YosysHQ/yosys)** — The CXXRTL backend in Yosys compiles synthesizable RTL to standalone C++ that runs without a separate simulator kernel; useful for embedded co-simulation.
