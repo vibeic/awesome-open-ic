@@ -178,6 +178,8 @@ Functional and formal verification frameworks. Simulators themselves live in [si
   `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[cocotbext-fcov](https://github.com/furiosa-ai/cocotbext-fcov)** — cocotb extension for collecting functional coverage (covergroups and coverpoints) from Python testbenches, from FuriosaAI.
   `License: MIT` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
+- **[Axiom](https://github.com/meetbhadra701-cloud/Axiom)** — Mutation testing for cocotb testbenches that plants one-line faults in a Verilog module, reruns the existing tests, and lists the faults they miss.
+  `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 
 ## Formal Verification
 
