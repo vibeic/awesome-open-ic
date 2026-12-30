@@ -349,6 +349,8 @@ Digital, analog, and mixed-signal simulators plus waveform viewers.
   `License: MIT` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[fdtd](https://github.com/flaport/fdtd)** — Python 3D electromagnetic FDTD simulator with a NumPy/PyTorch backend for modeling photonic structures and waveguides.
   `License: MIT` | `Last commit: 2025` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
+- **[Wavecut](https://github.com/luyan3/wavecut)** — Browser-based 2D FDTD simulator for integrated waveguides, with movable probes for comparing optical power in directional couplers.
+  `License: MIT` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[SAX](https://github.com/gdsfactory/sax)** — S-parameter-based circuit simulator for photonic integrated circuits, built on JAX for differentiable and hardware-accelerated frequency-domain analysis.
   `License: Apache-2.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[femwell](https://github.com/HelgeGehring/femwell)** — Finite-element solver for photonic and electromagnetic problems, covering waveguide mode, thermal, and RF analysis on top of scikit-fem.
