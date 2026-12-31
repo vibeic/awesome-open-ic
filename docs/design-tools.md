@@ -604,6 +604,8 @@ Open-source EDA tools that take a design from RTL through synthesis, place-and-r
   `License: GPL-3.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[KLayout Library Manager](https://github.com/iic-jku/klayout-library-manager)** — KLayout plugin from JKU Linz for hierarchical layout libraries, storing library cells as OASIS-based `.klay` layouts and library maps as JSON `.klib` files.
   `License: GPL-3.0` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
+- **[CellClash](https://github.com/luyan3/cellclash)** — KLayout-based CLI that compares geometry, labels, and hierarchy for cells sharing a name across GDSII and OASIS files before layout assembly.
+  `License: MIT` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[klayout_pyxs](https://github.com/gdsfactory/klayout_pyxs)** — Python port of the XSection add-on for KLayout that builds a cross-section view of a layout from a technology description script.
   `License: MIT` | `Last commit: 2026` | ![MCP](https://img.shields.io/badge/MCP-no-lightgrey) *contribution wanted — wrap this in mcp-eda-server*
 - **[capiche](https://github.com/RTimothyEdwards/capiche)** — Parasitic-capacitance analysis of foundry metal stackups that builds FasterCap geometries from a PDK and generates the resulting capacitance parameters for a Magic technology file.
